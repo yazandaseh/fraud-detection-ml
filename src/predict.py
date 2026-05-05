@@ -1,6 +1,8 @@
 import joblib
 import pandas as pd
 
+print("Running fraud prediction...")
+
 def predict_transaction():
     model = joblib.load("models/fraud_model.pkl")
 

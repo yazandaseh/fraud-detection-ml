@@ -22,3 +22,9 @@ The model is trained on transaction data containing features such as:
 - pandas
 - scikit-learn
 - joblib
+
+## Future Improvements
+
+- Add real-world transaction dataset
+- Improve model accuracy with feature engineering
+- Deploy as a web API

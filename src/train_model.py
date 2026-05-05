@@ -5,6 +5,7 @@ from sklearn.metrics import classification_report, accuracy_score
 import joblib
 import os
 
+print("Training fraud detection model...")
 
 def train_model():
     data_path = "data/transactions.csv"
